@@ -24,4 +24,4 @@ Estudante de **Ciência da Computação** na Universidade Tiradentes (Aracaju/SE
 ## 🚀 Projetos em destaque
 - [Academia Total Fitness](https://pedromelounit.github.io/site-academia-total-fitness/): landing page responsiva com planos e grade de aulas gerados por JavaScript
 - [Lanche da Praça](https://pedromelounit.github.io/cardapio-lanchonete/): cardápio online em Angular com carrinho e pedido pelo WhatsApp
-- - [Navalha Barbearia](https://pedromelounit.github.io/agenda-barbearia/): agendamento online em Angular com cálculo de horários livres e painel do barbeiro
+-  [Navalha Barbearia](https://pedromelounit.github.io/agenda-barbearia/): agendamento online em Angular com cálculo de horários livres e painel do barbeiro
