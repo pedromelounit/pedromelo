@@ -1,2 +1,18 @@
-# pedromelo
-Meu perfil
+# Olá, eu sou o Pedro Melo 👋
+
+Estudante de **Ciência da Computação** na Universidade Tiradentes (Aracaju/SE), desenvolvendo sites e sistemas para pequenos negócios.
+
+- 💻 Crio sites para pequenos negócios como autônomo ([@dev.pmelo](https://instagram.com/dev.pmelo))
+- 🤖 Participei de projetos de chatbots de atendimento com Python e JavaScript
+- 🌱 Sempre aprendendo novas tecnologias
+- 📫 Contato: p.r.n.m2004@gmail.com
+
+## 🛠️ Tecnologias
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 🚀 Projetos em destaque
+- [Academia Total Fitness](https://pedromelounit.github.io/site-academia-total-fitness/): landing page responsiva com planos e grade de aulas gerados por JavaScript
